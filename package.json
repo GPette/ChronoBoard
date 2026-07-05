@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "lucide-react": "^0.292.0",
+    "lucide-react": "latest",
     "tailwindcss": "^3.3.5"
   },
   "devDependencies": {
